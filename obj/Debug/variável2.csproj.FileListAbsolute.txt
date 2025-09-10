@@ -1,0 +1,7 @@
+C:\Users\2EM\Desktop\atividade2C#\variável2\bin\Debug\variável2.exe.config
+C:\Users\2EM\Desktop\atividade2C#\variável2\bin\Debug\variável2.exe
+C:\Users\2EM\Desktop\atividade2C#\variável2\bin\Debug\variável2.pdb
+C:\Users\2EM\Desktop\atividade2C#\variável2\obj\Debug\variável2.csproj.AssemblyReference.cache
+C:\Users\2EM\Desktop\atividade2C#\variável2\obj\Debug\variável2.csproj.CoreCompileInputs.cache
+C:\Users\2EM\Desktop\atividade2C#\variável2\obj\Debug\variável2.exe
+C:\Users\2EM\Desktop\atividade2C#\variável2\obj\Debug\variável2.pdb
